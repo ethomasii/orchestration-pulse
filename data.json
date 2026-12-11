@@ -1,0 +1,462 @@
+{
+  "title": "Orchestrator adoption: week of 2026-11-30",
+  "subtitle": "Dagster, Prefect, Apache Airflow, Kestra and Mage-ai, latest week vs prior weeks",
+  "summary": "PyPI downloads rebounded across the board in the week of 2026-11-30 after a broad dip the week before. Prefect (+31.9%) and Dagster (+19.3%) rose most, and Mage-ai (+12.2%) and Airflow (+8.0%) also gained. Kestra was flat (-0.5%). Airflow and Dagster also had committer spikes (94 and 21), but Airflow's issue backlog grew (90 opened vs 41 closed). Most Hacker News posts in the data look like keyword matches rather than real discussion of these tools. GitHub star data is null for every project, so it isn't used.",
+  "headline_metrics": [
+    {
+      "label": "Prefect PyPI downloads",
+      "value": "2,588,371",
+      "delta": "+31.9% WoW",
+      "tone": "positive"
+    },
+    {
+      "label": "Dagster PyPI downloads",
+      "value": "2,535,201",
+      "delta": "+19.3% WoW",
+      "tone": "positive"
+    },
+    {
+      "label": "Airflow PyPI downloads",
+      "value": "1,193,652",
+      "delta": "+8.0% WoW",
+      "tone": "neutral"
+    },
+    {
+      "label": "Kestra PyPI downloads",
+      "value": "1,064,856",
+      "delta": "-0.5% WoW",
+      "tone": "neutral"
+    },
+    {
+      "label": "Mage-ai PyPI downloads",
+      "value": "3,943",
+      "delta": "+12.2% WoW",
+      "tone": "positive"
+    },
+    {
+      "label": "Airflow issues opened vs closed",
+      "value": "90 vs 41",
+      "delta": "issues index 226",
+      "tone": "warning"
+    }
+  ],
+  "items": [
+    {
+      "key": "prefect",
+      "title": "prefect",
+      "subtitle": "2,588,371 downloads, +31.9% WoW",
+      "badge": "Rising",
+      "tone": "positive",
+      "summary": "Downloads jumped 31.9% to 2,588,371, more than recovering the prior week's -17.7% drop. They are still below the 3,766,156 peak of the week of 2026-08-03.",
+      "sections": [
+        {
+          "heading": "What moved",
+          "tone": "positive",
+          "bullets": [
+            "Downloads: 2,588,371, up from 1,962,965 the week before (-17.7%) and 2,385,687 two weeks earlier.",
+            "Active committers: 14, down from 20 the prior week and 27 on 2026-11-09.",
+            "Issues: 16 opened and 15 closed, the same as the prior week's opened count and in line with recent weeks.",
+            "Download index is 114.1, up from 86.5 last week."
+          ]
+        },
+        {
+          "heading": "Community buzz",
+          "tone": "neutral",
+          "body": "The data shows 36 HN posts this week, but the top posts (post-quantum cryptography, Claude and ML tasks) don't mention Prefect. They look like keyword matches, so I read nothing into them about Prefect sentiment."
+        }
+      ],
+      "sources": [
+        {
+          "title": "NSA advises immediate transition to post-quantum cryptography (HN, 2784 pts)",
+          "url": "https://news.ycombinator.com/item?id=50730738"
+        },
+        {
+          "title": "People report Claude sabotages any ML-related projects/tasks (HN, 1130 pts)",
+          "url": "https://news.ycombinator.com/item?id=50698797"
+        },
+        {
+          "title": "Cloudflare will be fully post-quantum in 2027 (HN, 930 pts)",
+          "url": "https://news.ycombinator.com/item?id=50744609"
+        }
+      ],
+      "data_metrics": [
+        {
+          "label": "PyPI downloads",
+          "value": "2.59M",
+          "tone": "neutral"
+        },
+        {
+          "label": "Downloads WoW %",
+          "value": "+31.90%",
+          "tone": "positive"
+        },
+        {
+          "label": "Stars",
+          "value": "-",
+          "tone": "neutral"
+        },
+        {
+          "label": "Stars this week",
+          "value": "-",
+          "tone": "neutral"
+        },
+        {
+          "label": "Active committers",
+          "value": "14.00",
+          "tone": "neutral"
+        },
+        {
+          "label": "Issues Opened",
+          "value": "16.00",
+          "tone": "neutral"
+        },
+        {
+          "label": "Issues Closed",
+          "value": "15.00",
+          "tone": "neutral"
+        },
+        {
+          "label": "Hn Posts",
+          "value": "36.00",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "key": "dagster",
+      "title": "dagster",
+      "subtitle": "2,535,201 downloads, +19.3% WoW",
+      "badge": "Rising",
+      "tone": "positive",
+      "summary": "Downloads rose 19.3% to 2,535,201, recovering from two weeks of declines and nearly matching the 2,718,911 of 2026-11-09. Committer activity hit its highest level in the dataset.",
+      "sections": [
+        {
+          "heading": "What moved",
+          "tone": "positive",
+          "bullets": [
+            "Downloads: 2,535,201 vs 2,124,654 the week before (-13.9%) and 2,467,577 on 2026-11-16.",
+            "Active committers: 21, up from 3 the prior week. The previous high was 12.",
+            "Issues: 5 opened and 23 closed, a net reduction in open issues.",
+            "Download index is 120.8, up from 101.2."
+          ]
+        },
+        {
+          "heading": "Community buzz",
+          "tone": "neutral",
+          "body": "The 11 HN posts this week (e.g. Weavon, misa77, Pryzmera) are about unrelated projects and are likely keyword matches. The one directly relevant HN item in the dataset is from the week of 2026-07-13, when 'Prefect Acquires Dagster' drew 10-12 pts. This week's data doesn't show whether it relates to the download rebound."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust (HN, 351 pts)",
+          "url": "https://news.ycombinator.com/item?id=50762625"
+        },
+        {
+          "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd (HN, 293 pts)",
+          "url": "https://news.ycombinator.com/item?id=50742379"
+        },
+        {
+          "title": "Show HN: Pryzmera \u2013 Fast PDF viewer fully rendering on the GPU (HN, 179 pts)",
+          "url": "https://news.ycombinator.com/item?id=50730306"
+        },
+        {
+          "title": "Prefect Acquires Dagster (HN, 12 pts, week of 2026-07-13)",
+          "url": "https://news.ycombinator.com/item?id=48894831"
+        }
+      ],
+      "data_metrics": [
+        {
+          "label": "PyPI downloads",
+          "value": "2.54M",
+          "tone": "neutral"
+        },
+        {
+          "label": "Downloads WoW %",
+          "value": "+19.30%",
+          "tone": "positive"
+        },
+        {
+          "label": "Stars",
+          "value": "-",
+          "tone": "neutral"
+        },
+        {
+          "label": "Stars this week",
+          "value": "-",
+          "tone": "neutral"
+        },
+        {
+          "label": "Active committers",
+          "value": "21.00",
+          "tone": "neutral"
+        },
+        {
+          "label": "Issues Opened",
+          "value": "5.00",
+          "tone": "neutral"
+        },
+        {
+          "label": "Issues Closed",
+          "value": "23.00",
+          "tone": "neutral"
+        },
+        {
+          "label": "Hn Posts",
+          "value": "11.00",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "key": "apache-airflow",
+      "title": "apache-airflow",
+      "subtitle": "1,193,652 downloads, +8.0% WoW",
+      "badge": "Flat",
+      "tone": "warning",
+      "summary": "Downloads rose 8.0% to 1,193,652 after a -17.0% week, so they are still below the 1,331,781 of 2026-11-16. The longer picture is a large decline from about 5.2M in mid-July.",
+      "sections": [
+        {
+          "heading": "What moved",
+          "tone": "warning",
+          "bullets": [
+            "Downloads: 1,193,652 vs 1,104,888 the week before. They are well below the ~4.4M of the week of 2026-08-17 and 5,201,616 on 2026-07-13, and fell -51.2% in the week of 2026-08-24.",
+            "Active committers: 94, up from 67 the prior week.",
+            "Issues: 90 opened vs 41 closed. This is the largest opened count in the data and an issues index of 226, so the backlog grew.",
+            "Download index is 42.2, up from 39.0."
+          ]
+        },
+        {
+          "heading": "Community buzz",
+          "tone": "neutral",
+          "body": "This week's 2 HN posts are about sandboxing AI agents ('Airlock' projects) and don't appear to concern Apache Airflow. They look like name matches, so there is no real Airflow buzz signal."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Show HN: Claude Airlock, or how to spy on a sandboxed Claude Code (HN, 3 pts)",
+          "url": "https://news.ycombinator.com/item?id=50733764"
+        },
+        {
+          "title": "Airlock \u2013 Egress firewall for AI agents with hash-chained immutable ledger (HN, 1 pt)",
+          "url": "https://news.ycombinator.com/item?id=50767452"
+        }
+      ],
+      "data_metrics": [
+        {
+          "label": "PyPI downloads",
+          "value": "1.19M",
+          "tone": "neutral"
+        },
+        {
+          "label": "Downloads WoW %",
+          "value": "+8.00%",
+          "tone": "positive"
+        },
+        {
+          "label": "Stars",
+          "value": "-",
+          "tone": "neutral"
+        },
+        {
+          "label": "Stars this week",
+          "value": "-",
+          "tone": "neutral"
+        },
+        {
+          "label": "Active committers",
+          "value": "94.00",
+          "tone": "neutral"
+        },
+        {
+          "label": "Issues Opened",
+          "value": "90.00",
+          "tone": "neutral"
+        },
+        {
+          "label": "Issues Closed",
+          "value": "41.00",
+          "tone": "neutral"
+        },
+        {
+          "label": "Hn Posts",
+          "value": "2.00",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "key": "kestra",
+      "title": "kestra",
+      "subtitle": "1,064,856 downloads, -0.5% WoW",
+      "badge": "Flat",
+      "tone": "neutral",
+      "summary": "Downloads were essentially unchanged at 1,064,856 (-0.5%). They have held around 0.86-1.12M since falling 69.6% in the week of 2026-10-05, from a 2.83M peak.",
+      "sections": [
+        {
+          "heading": "What moved",
+          "tone": "neutral",
+          "bullets": [
+            "Downloads: 1,064,856 vs 1,070,737 the week before, a small slip.",
+            "Active committers: 24, down from 40 the prior week and from 124 on 2026-10-19.",
+            "Issues: 60 opened and 41 closed. More were opened than closed.",
+            "Download index is 78.9, steady vs 79.3."
+          ]
+        },
+        {
+          "heading": "Community buzz",
+          "tone": "neutral",
+          "body": "The 3 HN posts (Nylon Robotics SDK, subquadratic LLM serving, KestrelLock) appear to be name-similarity matches and not about Kestra. They scored 1-2 pts, so there is no real buzz signal."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Show HN: Nylon Robotics SDK (Baremetal on Pi, Linux-Free) (HN, 2 pts)",
+          "url": "https://news.ycombinator.com/item?id=50699146"
+        },
+        {
+          "title": "Subquadratic long-context LLM serving, certified against a stock kernel swap (HN, 1 pt)",
+          "url": "https://news.ycombinator.com/item?id=50714565"
+        },
+        {
+          "title": "Show HN: KestrelLock \u2013 Offline, one-time-purchase Windows privacy utilities (HN, 1 pt)",
+          "url": "https://news.ycombinator.com/item?id=50751719"
+        }
+      ],
+      "data_metrics": [
+        {
+          "label": "PyPI downloads",
+          "value": "1.06M",
+          "tone": "neutral"
+        },
+        {
+          "label": "Downloads WoW %",
+          "value": "-0.50%",
+          "tone": "negative"
+        },
+        {
+          "label": "Stars",
+          "value": "-",
+          "tone": "neutral"
+        },
+        {
+          "label": "Stars this week",
+          "value": "-",
+          "tone": "neutral"
+        },
+        {
+          "label": "Active committers",
+          "value": "24.00",
+          "tone": "neutral"
+        },
+        {
+          "label": "Issues Opened",
+          "value": "60.00",
+          "tone": "neutral"
+        },
+        {
+          "label": "Issues Closed",
+          "value": "41.00",
+          "tone": "neutral"
+        },
+        {
+          "label": "Hn Posts",
+          "value": "3.00",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "key": "mage-ai",
+      "title": "mage-ai",
+      "subtitle": "3,943 downloads, +12.2% WoW",
+      "badge": "Rising",
+      "tone": "positive",
+      "summary": "Downloads rose 12.2% to 3,943, the third straight weekly gain (+4.1%, +7.7%, +12.2%). The base is tiny and still well below the 12,445 of the week of 2026-07-20.",
+      "sections": [
+        {
+          "heading": "What moved",
+          "tone": "positive",
+          "bullets": [
+            "Downloads: 3,943 vs 3,514 the week before and 3,262 two weeks earlier.",
+            "Issues: 1 opened. Committer and issues-closed values are missing this week.",
+            "Download index is 71.2, up from 63.5."
+          ]
+        },
+        {
+          "heading": "Community buzz",
+          "tone": "neutral",
+          "body": "The data shows 82 HN posts, but the top posts (code-driven AI illustrations, Make Me a Million-Bench, WebGPU AI tools) don't mention Mage. The large count likely comes from broad keyword matching, so it isn't evidence of real attention."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Code-driven AI illustrations are more useful than images from image models (HN, 477 pts)",
+          "url": "https://news.ycombinator.com/item?id=50724017"
+        },
+        {
+          "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world (HN, 289 pts)",
+          "url": "https://news.ycombinator.com/item?id=50769052"
+        },
+        {
+          "title": "Show HN: AI tools that run in browser via WebGPU with no uploads (HN, 40 pts)",
+          "url": "https://news.ycombinator.com/item?id=50766754"
+        }
+      ],
+      "data_metrics": [
+        {
+          "label": "PyPI downloads",
+          "value": "3,943",
+          "tone": "neutral"
+        },
+        {
+          "label": "Downloads WoW %",
+          "value": "+12.20%",
+          "tone": "positive"
+        },
+        {
+          "label": "Stars",
+          "value": "-",
+          "tone": "neutral"
+        },
+        {
+          "label": "Stars this week",
+          "value": "-",
+          "tone": "neutral"
+        },
+        {
+          "label": "Active committers",
+          "value": "-",
+          "tone": "neutral"
+        },
+        {
+          "label": "Issues Opened",
+          "value": "1.00",
+          "tone": "neutral"
+        },
+        {
+          "label": "Issues Closed",
+          "value": "-",
+          "tone": "neutral"
+        },
+        {
+          "label": "Hn Posts",
+          "value": "82.00",
+          "tone": "neutral"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Data caveats",
+      "bullets": [
+        "GitHub stars and star deltas are null for all projects, so no star-based conclusions are drawn.",
+        "Hacker News top_posts are mostly unrelated to the projects (likely keyword or name matches), so treat HN counts as weak sentiment signals.",
+        "Mage-ai has gaps in committer and issues data in many weeks."
+      ]
+    }
+  ],
+  "tables": [],
+  "footer": "Generated automatically from PyPI, GitHub, and Hacker News.",
+  "generated_at": "Dec 10, 2026 8:26 PM PST"
+}
